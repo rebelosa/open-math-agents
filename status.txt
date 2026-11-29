@@ -1,0 +1,40 @@
+23:30:03 budget (App token, limit 15000): core 11590, graphql 9988, queue 15059, busy 16/16
+23:30:03 budget pace: 30 calls/min, 23 min to reset, slots allowed 16
+23:30:10 writer handoff: reviews 16/16, waiting 8/8
+23:30:18 budget (App token, limit 15000): core 11584, graphql 9988, queue 15059, busy 16/16
+23:30:18 budget pace: 28 calls/min, 23 min to reset, slots allowed 16
+23:30:26 writer handoff: reviews 16/16, waiting 8/8
+23:30:33 budget (App token, limit 15000): core 11575, graphql 9988, queue 15068, busy 16/16
+23:30:33 budget pace: 30 calls/min, 23 min to reset, slots allowed 16
+23:30:41 writer handoff: reviews 16/16, waiting 8/8
+23:30:47 budget (App token, limit 15000): core 11565, graphql 9988, queue 15068, busy 16/16
+23:30:47 budget pace: 34 calls/min, 22 min to reset, slots allowed 16
+23:30:56 writer handoff: reviews 16/16, waiting 8/8
+23:31:02 budget (App token, limit 15000): core 11555, graphql 9988, queue 15080, busy 16/16
+23:31:02 budget pace: 36 calls/min, 22 min to reset, slots allowed 16
+23:31:12 writer handoff: reviews 16/16, waiting 0/8
+23:31:17 budget (App token, limit 15000): core 14436, graphql 9895, queue 15080, busy 16/16
+23:31:27 writer handoff: reviews 16/16, waiting 6/8
+23:31:32 budget (App token, limit 15000): core 11480, graphql 9988, queue 15036, busy 16/16
+23:31:42 writer handoff: reviews 16/16, waiting 8/8
+23:31:47 budget (App token, limit 15000): core 11466, graphql 9988, queue 15036, busy 16/16
+23:31:47 budget pace: 42 calls/min, 21 min to reset, slots allowed 16
+23:31:57 writer handoff: reviews 16/16, waiting 8/8
+23:32:03 budget (App token, limit 15000): core 11455, graphql 9988, queue 15023, busy 16/16
+23:32:03 budget pace: 41 calls/min, 21 min to reset, slots allowed 16
+23:32:12 writer handoff: reviews 16/16, waiting 8/8
+23:32:17 budget (App token, limit 15000): core 11444, graphql 9988, queue 15023, busy 16/16
+23:32:17 budget pace: 43 calls/min, 21 min to reset, slots allowed 16
+23:32:27 writer handoff: reviews 16/16, waiting 8/8
+23:32:32 budget (App token, limit 15000): core 11430, graphql 9988, queue 15032, busy 16/16
+23:32:32 budget pace: 47 calls/min, 21 min to reset, slots allowed 16
+23:32:42 writer handoff: reviews 16/16, waiting 8/8
+23:32:48 budget (App token, limit 15000): core 11403, graphql 9988, queue 15032, busy 16/16
+23:32:48 budget pace: 65 calls/min, 20 min to reset, slots allowed 16
+23:32:57 writer handoff: reviews 16/16, waiting 8/8
+23:33:02 budget (App token, limit 15000): core 11349, graphql 9988, queue 15037, busy 16/16
+23:33:02 budget pace: 120 calls/min, 20 min to reset, slots allowed 16
+23:33:12 writer handoff: reviews 16/16, waiting 0/8
+writer receipts: recovered 63 credit requests
+23:33:18 budget (App token, limit 15000): core 11294, graphql 9988, queue 15037, busy 16/16
+23:33:18 budget pace: 148 calls/min, 20 min to reset, slots allowed 16
